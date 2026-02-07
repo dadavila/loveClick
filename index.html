@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LoveClick 💘</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- FX canvases -->
+  <canvas id="trail"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <main class="app">
+    <header class="top">
+      <div class="brand">LoveClick <span>💘</span></div>
+      <div class="hint">mueve el mouse ✨</div>
+    </header>
+
+    <!-- TICKET -->
+    <section id="ticketStage" class="stage active" aria-live="polite">
+      <button id="ticketBtn" class="ticket" type="button" aria-label="Abrir premio">
+        <div class="ticket__wrap">
+          <div class="ticket__ribbon"></div>
+          <div class="ticket__card">
+            <div class="ticket__badge">🎁</div>
+            <h1 class="ticket__title">¡Ganaste un premio!</h1>
+            <p class="ticket__sub">Toca para abrir tu ticket ✨</p>
+            <div class="ticket__code">LC-VALENTINE</div>
+          </div>
+        </div>
+      </button>
+      <p class="mini">* Este link es solo para ti.</p>
+    </section>
+
+    <!-- MEME + QUESTION -->
+    <section id="memeStage" class="stage" aria-live="polite">
+      <div class="card">
+        <h2 class="card__title">💌 Mensaje desbloqueado</h2>
+
+        <div class="meme">
+          <img id="memeImg" class="meme__img" alt="Gatito amoroso" />
+          <div id="memeFallback" class="meme__fallback" aria-hidden="true">
+            🐱💘<br/>
+            <span>gatito amoroso mode: ON</span>
+          </div>
+          <p class="meme__caption">
+            Bae… ¿quieres ser mi Valentine? 🥺👉👈
+          </p>
+        </div>
+
+        <div class="cta">
+          <button id="yesBtn" class="btn btn--yes" type="button">Sí 💖</button>
+          <button id="noBtn" class="btn btn--no" type="button">No 🙃</button>
+        </div>
+
+        <p id="noText" class="noText"></p>
+      </div>
+    </section>
+
+    <!-- YES CELEBRATION -->
+    <section id="yesStage" class="stage" aria-live="polite">
+      <div class="card card--center">
+        <h2 class="card__title big">¡¡SÍÍÍ!! 💞</h2>
+        <p class="card__subtitle">Me hiciste el día 🥹</p>
+
+        <div class="celebration">
+           <img src="assets/catFinal.jpg" alt="" class="celebrationImage">
+        </div>
+
+        <p class="final">
+          Bae… gracias por estar conmigo 💖<br/>
+          Ojalá pronto consiga ese trabajo de programador<br/>
+          para que no falte nada en nuestra próxima casita 🏡✨
+          <br/><br/>
+          <span class="sig">— David D.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
